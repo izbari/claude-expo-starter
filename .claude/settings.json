@@ -1,5 +1,21 @@
 {
   "enabledPlugins": {
     "expo@claude-plugins-official": true
+  },
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc --noEmit)",
+      "Bash(npx expo lint)",
+      "Bash(npx expo-doctor)",
+      "Bash(npx expo install:*)",
+      "Bash(git log:*)",
+      "Bash(git diff:*)",
+      "Bash(git status)"
+    ],
+    "deny": [
+      "Read(./**/*.p8)",
+      "Read(./.env.release)",
+      "Read(./.env*.local)"
+    ]
   }
 }

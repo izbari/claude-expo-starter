@@ -1,0 +1,19 @@
+PURPOSE
+<One or two sentences: what the app does and who it is for.>
+
+HOW TO TEST
+1. <First screen and what to tap.>
+2. <The core flow, step by step.>
+3. <Where the paywall appears and how to reach it.>
+
+ACCOUNT
+<"No login is needed." or the demo account's email and password.>
+
+EXTERNAL SERVICES
+<Every service the app talks to and why, for example: RevenueCat for purchases, Firebase Analytics for anonymous usage events (no user content), an AI model on the device.>
+
+REGIONS
+<Where the app is available, and any region you removed on purpose.>
+
+REGULATED INDUSTRY
+<"None." or what applies, for example: "Not a medical device; it does not diagnose or treat.">

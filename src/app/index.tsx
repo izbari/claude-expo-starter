@@ -8,6 +8,7 @@ import { ThemedText } from '@/components/themed-text';
 import { ThemedView } from '@/components/themed-view';
 import { WebBadge } from '@/components/web-badge';
 import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
+import { t } from '@/i18n';
 
 function getDevMenuHint() {
   if (Platform.OS === 'web') {
@@ -35,7 +36,7 @@ export default function HomeScreen() {
         <ThemedView style={styles.heroSection}>
           <AnimatedIcon />
           <ThemedText type="title" style={styles.title}>
-            Welcome to&nbsp;Expo
+            {t({ en: 'Welcome to\u00a0Expo', tr: "Expo'ya\u00a0hoş\u00a0geldin" })}
           </ThemedText>
         </ThemedView>
 

@@ -41,3 +41,6 @@ example
 # generated native folders
 /ios
 /android
+
+# App Store Connect API key settings for scripts/release-ios.sh
+.env.release

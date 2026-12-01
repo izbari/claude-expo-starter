@@ -39,3 +39,13 @@ Docs: https://docs.expo.dev/eas/index.md
 - If `ios/` and `android/` directories do not exist, they are generated (Continuous Native Generation). Never create or edit them by hand — configure native behavior in `app.json` and config plugins.
 - Expo Go only includes its bundled native modules. After adding a library with native code, the app needs a development build: `npx expo run:ios|android` locally, or `eas build --profile development`.
 - Prefer recommended Expo modules over third-party libraries, and check your available skills before adding dependencies. Docs: https://docs.expo.dev/versions/latest/index.md
+
+## Shipping to the App Store
+
+This template adds a release workflow on top of the Expo defaults. Skills: `release` and `add-language` in `.claude/skills/`.
+
+- `docs/launch/CHECKLIST.md` is the app's launch log. Read it before any release work, and add a dated line after each submission and each review result.
+- `docs/launch/review-notes.txt` is pasted into App Review Information. Keep it true when the app changes (new external service, new login, new region).
+- Interface text goes through `t({ en, tr, ... })` from `src/i18n.ts`, never a bare string in a screen. Case changes use `upper()` / `lower()` so Turkish "i" stays correct.
+- Analytics events describe actions, never user content. Anything new the app collects must also go into App Privacy in App Store Connect and the privacy policy.
+- `scripts/release-ios.sh` builds on EAS and submits to TestFlight. Run it only after the user confirms. Never read or print `.p8` keys or `.env.release`.
