@@ -44,3 +44,6 @@ example
 
 # App Store Connect API key settings for scripts/release-ios.sh
 .env.release
+
+# Claude Code local settings can hold commands with secrets
+.claude/settings.local.json
