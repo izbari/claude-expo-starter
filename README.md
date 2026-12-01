@@ -7,10 +7,13 @@ It is the setup behind a handful of small iOS apps released in November 2026; on
 ## Start
 
 ```bash
-npx create-expo-app@latest my-app --template https://github.com/izbari/claude-expo-starter
+npx degit izbari/claude-expo-starter my-app
 cd my-app
+npm install
 npx expo start
 ```
+
+Or press **Use this template** on GitHub. Do not use `create-expo-app --template <this repo>`: it skips dot-folders it does not know, so `.claude/skills` and `.env.release.example` would be missing.
 
 Then open the project in Claude Code. `CLAUDE.md` points to `AGENTS.md`, which has Expo's own rules plus a "Shipping to the App Store" section.
 
