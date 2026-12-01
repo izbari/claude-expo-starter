@@ -49,3 +49,7 @@ This template adds a release workflow on top of the Expo defaults. Skills: `rele
 - Interface text goes through `t({ en, tr, ... })` from `src/i18n.ts`, never a bare string in a screen. Case changes use `upper()` / `lower()` so Turkish "i" stays correct.
 - Analytics events describe actions, never user content. Anything new the app collects must also go into App Privacy in App Store Connect and the privacy policy.
 - `scripts/release-ios.sh` builds on EAS and submits to TestFlight. Run it only after the user confirms. Never read or print `.p8` keys or `.env.release`.
+- Purchases go through `src/native/purchases.ts` (RevenueCat). Gate paid features with `usePro()`; never check product IDs in screens. Keys come from `EXPO_PUBLIC_REVENUECAT_*` in `.env.local`; never hard-code them.
+- The paywall (`src/app/paywall.tsx`) must keep the price, the billing period, the trial terms, "Restore purchases", and the Terms of Use and Privacy Policy links. App Review rejects a paywall without them.
+- Real purchases need a development build (`npx eas-cli@latest build --profile development` or `--profile simulator`). In Expo Go and on web, RevenueCat runs in browser mode and nothing is charged.
+- Usage events go through `track()` in `src/native/analytics.ts`. It only logs in development until someone wires a provider there.

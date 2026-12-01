@@ -1,4 +1,5 @@
 import * as Device from 'expo-device';
+import { Link } from 'expo-router';
 import { Platform, StyleSheet } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -9,6 +10,7 @@ import { ThemedView } from '@/components/themed-view';
 import { WebBadge } from '@/components/web-badge';
 import { BottomTabInset, MaxContentWidth, Spacing } from '@/constants/theme';
 import { t } from '@/i18n';
+import { usePro } from '@/native/purchases';
 
 function getDevMenuHint() {
   if (Platform.OS === 'web') {
@@ -30,6 +32,7 @@ function getDevMenuHint() {
 }
 
 export default function HomeScreen() {
+  const pro = usePro();
   return (
     <ThemedView style={styles.container}>
       <SafeAreaView style={styles.safeArea}>
@@ -38,6 +41,13 @@ export default function HomeScreen() {
           <ThemedText type="title" style={styles.title}>
             {t({ en: 'Welcome to\u00a0Expo', tr: "Expo'ya\u00a0hoş\u00a0geldin" })}
           </ThemedText>
+          {pro ? (
+            <ThemedText themeColor="textSecondary">{t({ en: 'Pro is active', tr: 'Pro aktif' })}</ThemedText>
+          ) : (
+            <Link href="/paywall">
+              <ThemedText type="link">{t({ en: 'See Pro', tr: "Pro'ya bak" })}</ThemedText>
+            </Link>
+          )}
         </ThemedView>
 
         <ThemedText type="code" style={styles.code}>
@@ -47,7 +57,7 @@ export default function HomeScreen() {
         <ThemedView type="backgroundElement" style={styles.stepContainer}>
           <HintRow
             title="Try editing"
-            hint={<ThemedText type="code">src/app/index.tsx</ThemedText>}
+            hint={<ThemedText type="code">src/app/(tabs)/index.tsx</ThemedText>}
           />
           <HintRow title="Dev tools" hint={getDevMenuHint()} />
           <HintRow
