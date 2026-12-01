@@ -38,6 +38,10 @@ scripts/release-ios.sh
 
 Or ask Claude Code to "release a new version"; the `release` skill walks the checklist first.
 
+## Web
+
+`app.json` sets `web.output` to `single`. The interface language comes from the device, so a server-rendered page (`server` or `static`) is built in the server's language and React reports a hydration error (#418) when the browser's language differs. Switch back only if you move language detection to the client.
+
 ## Known issues from the Expo template
 
 A fresh SDK 58 default template reports type errors until `npx expo start` has generated `expo-env.d.ts`, and `expo lint` flags `src/hooks/use-color-scheme.web.ts`. Both come from the upstream template, not from this one.
