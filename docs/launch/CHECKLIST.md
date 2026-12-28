@@ -21,6 +21,7 @@ Work top to bottom. Each line is something that has blocked or delayed a real su
 - [ ] Language table printed: every launch language has app texts, permissions, notifications, product names, listing, screenshots, preview video, header and search asset.
 - [ ] Product page header, 3840 × 1646, video of 5 to 30 s or a still PNG.
 - [ ] Search results asset, 3:2, up to 3840 × 2560, video of 5 to 30 s or a still. Judged at 350 px wide.
+- [ ] The rating card is asked for after finished work of the person's own, never after an error, and the rule has tests.
 - [ ] Category, age rating, content rights, copyright.
 - [ ] Price and payment model decided by the owner, with the date written here.
 - [ ] Price and availability. Some regions need extra filings (for example China mainland needs an ICP filing, and AI apps more); remove them rather than waiting.

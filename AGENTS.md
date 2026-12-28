@@ -123,6 +123,18 @@ Docs: https://docs.expo.dev/eas/index.md
 - No sales messages unless the person said yes to those, and nothing private on the lock screen.
 - Test on a real phone before launch: permission given, permission refused, app closed, tap.
 
+### Asking for a rating
+
+Every app asks for a rating, and only at a happy moment.
+
+- **Use the store's own card only** (`expo-store-review`, StoreKit, Play In-App Review). No "do you like the app?" question first, no stars of your own, no reward, no button that opens the card. Both stores forbid sorting out unhappy people.
+- **A happy moment is finished work of the person's own:** an export saved, a report sent, a goal reached. A sample file, onboarding and a purchase do not count.
+- Ask on a calm screen, after the person has come back to it and the transition is over. Never on top of a sheet, a keyboard or unfinished work.
+- Conditions: a second day of use, no error in this session, at least 60 seconds since a paywall closed, at least 120 days since the last request. Never after a failure, a low score or sad news.
+- Keep the decision in one pure function with tests.
+- Settings has a "Rate the app" row that opens the store's review page. Hide it while the store page is not open yet.
+- Count `review_prompt` with the moment and the day of use. The stores never say whether the card was shown or a rating was left, so report requests and ratings as two numbers.
+
 ## 6. Data and privacy
 
 - Usage events go through `track()` in `src/native/analytics.ts`. They describe actions, never what the user wrote, photographed or opened.
