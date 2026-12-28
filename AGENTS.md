@@ -108,7 +108,9 @@ Docs: https://docs.expo.dev/eas/index.md
 - **The paywall sells, and it looks like it.** It is the most polished screen of the app, not a list of prices:
   - The yearly plan is selected and says what it saves, in a loud badge ("Save 58%"), with the price per month and what twelve monthly payments would cost. All of it is worked out from the store's own prices at run time, in the buyer's currency, rounded down. No saving worth showing (under 10%), no badge.
   - The top half is a moving picture made from the app's one strong shape. It shows what the person gets, and it changes when they tap another plan.
-  - Three short benefits at most, in the words of the customer's result. One button, always in view, with the billed price on it.
+  - The old price crossed out next to the new one, for example ~~$35.88~~ $14.99. The crossed-out number has to be real and labelled: twelve monthly payments, or a price that was charged before. Never an invented one.
+  - Every feature of the app in one clear list, with "Unlimited" in the title wherever it is true. Say honestly what stays free.
+  - One button, always in view, with the billed price on it.
   - Look at it on the smallest and the largest phone, in every language, in dark mode, with Reduce Motion on, and show it to the owner before release.
 - Paid features stay open offline and when the price list does not load.
 - Try buying, cancelling, pending, failing, offline and restoring. Real purchases need a development build; in Expo Go and on the web nothing is charged.
