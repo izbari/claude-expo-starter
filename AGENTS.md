@@ -23,6 +23,7 @@ Write one page and decide: separate app, small feature in an app that exists, or
 - One real example from input to result, with the time or money it saves.
 - Rivals on the App Store, Google Play and the web, free ones included, with links and today's prices. Do not call a feature missing if you have not tried the app.
 - Where the first customers come from: the exact words they type, per country and language. The number of search results is not search volume.
+- **Languages, decided here and written down.** List the countries where this problem exists and the languages people search in there, then name the launch languages. An app for one country's rule needs that country's languages only; an app for everyone starts with more. English alone is a decision, never something that was forgotten.
 - What counts as success, in numbers and with a date, and what makes you stop.
 - Mark every number as measured, from a source, or a guess.
 
@@ -138,8 +139,14 @@ The store page is part of the product. **A new app is not ready until all of the
 - [ ] **App preview video**: 886 × 1920, 15 to 30 s, 30 fps, with an audio track. Real app footage with zooms and short captions. It has to make sense with no sound, and the best moment comes in the first second.
 - [ ] **Product page header**: 3840 × 1646, a video of 5 to 30 s or a still PNG.
 - [ ] **Search results asset**: 3:2, up to 3840 × 2560, a video of 5 to 30 s or a still. Judge it at 350 px wide.
-- [ ] Google Play: feature graphic 1024 × 500, phone screenshots, a promo video on YouTube.
+- [ ] Google Play: feature graphic 1024 × 500, phone screenshots, and a promo video. Play takes a YouTube link, not a file: a landscape film of its own on the owner's channel, public or unlisted, ads off, no age limit.
 - [ ] Description, promotional text, support page, marketing page and privacy page, all of them live.
+
+Languages:
+
+- A launch language is complete only when all of it exists: the app's texts, permission questions, notifications, emails and exported files, the paywall, product names in the store, the listing, keywords researched in that language (not translated), screenshots, preview video, header and search asset.
+- Record the footage again with the app running in that language, with names, dates, units and currency from that country. A translated caption over an English screen is not localized.
+- Before sending, print one table: language by item. An empty cell means not ready.
 
 The look of the store files:
 

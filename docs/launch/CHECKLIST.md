@@ -15,6 +15,7 @@ Work top to bottom. Each line is something that has blocked or delayed a real su
 - [ ] Support URL, marketing URL and privacy policy URL all load and are not the same page.
 - [ ] Screenshots for the largest iPhone size (6.9"). Every other size can reuse them.
 - [ ] App preview video, 886 × 1920, 15 to 30 s, 30 fps, with an audio track, in every store language. Only the app's own screens, no price.
+- [ ] Language table printed: every launch language has app texts, permissions, notifications, product names, listing, screenshots, preview video, header and search asset.
 - [ ] Product page header, 3840 × 1646, video of 5 to 30 s or a still PNG.
 - [ ] Search results asset, 3:2, up to 3840 × 2560, video of 5 to 30 s or a still. Judged at 350 px wide.
 - [ ] Category, age rating, content rights, copyright.
