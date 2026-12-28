@@ -18,7 +18,7 @@ Nothing here is clever. Each file exists because a submission got stuck without 
 | **Review notes** | `docs/launch/review-notes.txt`, in the order reviewers ask: purpose, how to test, account, external services, regions, regulated industry. |
 | **Release script** | `scripts/release-ios.sh`: `eas build --auto-submit` with an App Store Connect API key. No Apple ID password, no 2FA prompt. |
 | **EAS profiles** | `eas.json` with `development`, `simulator` and `production` (remote versioning, auto-incremented builds). |
-| **Claude Code** | `AGENTS.md` with Expo's rules plus shipping rules; skills `release` and `add-language`; `.claude/settings.json` with an allow list for typecheck, lint and doctor, and a deny list so the agent never reads `.p8` keys or env secrets. |
+| **Claude Code** | `AGENTS.md`, one rule set from the first idea to after launch (research, code, design, paywalls, privacy, tests, store page with preview video, review, short videos), with Expo's own rules inside; skills `release` and `add-language`; `.claude/settings.json` with an allow list for typecheck, lint and doctor, and a deny list so the agent never reads `.p8` keys or env secrets. |
 
 ## Start
 
