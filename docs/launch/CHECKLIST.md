@@ -15,6 +15,8 @@ Work top to bottom. Each line is something that has blocked or delayed a real su
 - [ ] Owner saw one page with the name, icon, screenshots, videos, header, search asset, in-app pictures and prices, and said yes. Date: ____
 - [ ] Support URL, marketing URL and privacy policy URL all load and are not the same page.
 - [ ] Screenshots for the largest iPhone size (6.9"). Every other size can reuse them.
+- [ ] First three screenshots explain what it is, how it works and what you get. Every main feature appears somewhere in the set.
+- [ ] Paywall shows the yearly saving, worked out from the store's prices, and was seen on a small and a large phone in every language.
 - [ ] App preview video, 886 × 1920, 15 to 30 s, 30 fps, with an audio track, in every store language. Only the app's own screens, no price.
 - [ ] Language table printed: every launch language has app texts, permissions, notifications, product names, listing, screenshots, preview video, header and search asset.
 - [ ] Product page header, 3840 × 1646, video of 5 to 30 s or a still PNG.

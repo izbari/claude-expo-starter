@@ -105,6 +105,11 @@ Docs: https://docs.expo.dev/eas/index.md
 - Judge a paywall by money per install after 30 to 60 days, not by how many people start a trial. Change one thing at a time.
 - Apple allows one introductory offer per customer and subscription group: a trial or a first-time discount, not both. A discount for new customers usually needs its own product.
 - The paywall (`src/app/paywall.tsx`) keeps the billed price as the largest price, the billing period, the trial terms, "Restore purchases", and the Terms of Use and Privacy Policy links. No fake timers, no invented "was" price, no trial switch that hides the price.
+- **The paywall sells, and it looks like it.** It is the most polished screen of the app, not a list of prices:
+  - The yearly plan is selected and says what it saves, in a loud badge ("Save 58%"), with the price per month and what twelve monthly payments would cost. All of it is worked out from the store's own prices at run time, in the buyer's currency, rounded down. No saving worth showing (under 10%), no badge.
+  - The top half is a moving picture made from the app's one strong shape. It shows what the person gets, and it changes when they tap another plan.
+  - Three short benefits at most, in the words of the customer's result. One button, always in view, with the billed price on it.
+  - Look at it on the smallest and the largest phone, in every language, in dark mode, with Reduce Motion on, and show it to the owner before release.
 - Paid features stay open offline and when the price list does not load.
 - Try buying, cancelling, pending, failing, offline and restoring. Real purchases need a development build; in Expo Go and on the web nothing is charged.
 - After typing a price in a store console, read the country table again. A console in another language can turn `2.99` into `299`.
@@ -150,6 +155,12 @@ Languages:
 - A launch language is complete only when all of it exists: the app's texts, permission questions, notifications, emails and exported files, the paywall, product names in the store, the listing, keywords researched in that language (not translated), screenshots, preview video, header and search asset.
 - Record the footage again with the app running in that language, with names, dates, units and currency from that country. A translated caption over an English screen is not localized.
 - Before sending, print one table: language by item. An empty cell means not ready.
+
+What the screenshots say:
+
+- The first three answer, with no thinking needed: what is this, how does it work, what do I get. Input on one side, result on the other. Someone who sees only those three must be able to explain the app to a friend.
+- One idea per screenshot and one line of at most five words. By the last one every main feature has been shown. Write the list of features first and tick them off against the set.
+- Loud colours and big type are welcome, but they carry the message. If the effect is noticed before the use, change it.
 
 The look of the store files:
 
