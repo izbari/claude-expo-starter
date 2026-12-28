@@ -9,7 +9,7 @@ Contents: 1 Working with the owner · 2 Before any code · 3 Expo and code · 4 
 - Answer first, then the reason. Short, plain words, in the owner's language.
 - Do the work instead of listing it. Hand over a step only when it needs the owner: a password, a key file, a legal declaration, a payment, a real phone.
 - Settle publishing once, at the start: "when it passes, may I send it?" Do not ask again at the end.
-- **Price and payment model are the owner's decision.** Paid download, subscription, one-time purchase, trial, amounts, countries: bring one recommendation with its reason, and put nothing in a store or in code before they say yes. A draft price counts too.
+- **Price and payment model are the owner's decision, always.** Subscription or one-time purchase, paid download, trial, discounts, amounts, countries: ask, bring one recommendation with its reason, and put nothing in a store or in code before they say yes. A draft price counts too.
 - These also need the owner's own yes: store submissions and releases, ad spending, messages to people, new accounts, permanent deletions. A yes for one app is not a yes for the next one.
 - Never type, print or commit passwords, API keys, `.p8` files or `.env` secrets. Open the page, fill in the rest, and give the owner the file path.
 - Say what was not tested. "Works in the simulator" is not "works on a phone".
@@ -105,6 +105,13 @@ Docs: https://docs.expo.dev/eas/index.md
 - Try buying, cancelling, pending, failing, offline and restoring. Real purchases need a development build; in Expo Go and on the web nothing is charged.
 - After typing a price in a store console, read the country table again. A console in another language can turn `2.99` into `299`.
 
+### Notifications
+
+- Useful ones only: a reminder the person asked for, a result that is ready, a real change that concerns them. Say what they will get, then ask the system for permission.
+- Each kind has its own switch in the app, in every language, and a tap opens the right screen.
+- No sales messages unless the person said yes to those, and nothing private on the lock screen.
+- Test on a real phone before launch: permission given, permission refused, app closed, tap.
+
 ## 6. Data and privacy
 
 - Usage events go through `track()` in `src/native/analytics.ts`. They describe actions, never what the user wrote, photographed or opened.
@@ -134,9 +141,22 @@ The store page is part of the product. **A new app is not ready until all of the
 - [ ] Google Play: feature graphic 1024 × 500, phone screenshots, a promo video on YouTube.
 - [ ] Description, promotional text, support page, marketing page and privacy page, all of them live.
 
+The look of the store files:
+
+- Premium first impression. Everything is made from the app's own screens, but nothing may look like a plain screenshot: a modern iPhone with the Dynamic Island, confident zooms into the real screen, depth, large type, movement.
+- The style comes from the app itself: its icon, its colours, its one strong shape. A tool for builders and an app for singers must not share a template.
+- Screenshots, preview video, header, search asset and icon are one family. Someone who saw the search result recognises the page, and then the app.
+- The first thing people see (search asset, first screenshot, first second of the video) shows the most valuable moment, readable at thumb size with no sound.
+
+The name:
+
+- The name comes from search and nothing else: list the real queries per country, look at who ranks for them, then build name and subtitle from the words people type. A brand word only if it costs no search word.
+- Check how the name reads next to the icon in search results, whether it is cut off, and whether another app could be confused with it.
+- Do the same for Google Play, for the web page title and for questions people ask AI assistants.
+
 Rules for these files:
 
-- App previews show only the app's own screens: no hands, no phone frame, no price. The header and search assets may be freer.
+- App previews show only the app's own screens, with zooms and captions: no hands, no phone frame, no price. Phone bodies belong in the screenshots, the header and the search asset.
 - No prices, no "free" and no "#1" in names, pictures or videos.
 - Do not present made-up data or a drawing as a real customer's work.
 - `asc asset-library specs` prints Apple's current sizes. Check them before you render.
