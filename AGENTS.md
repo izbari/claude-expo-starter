@@ -8,8 +8,11 @@ Contents: 1 Working with the owner · 2 Before any code · 3 Expo and code · 4 
 
 - Answer first, then the reason. Short, plain words, in the owner's language.
 - Do the work instead of listing it. Hand over a step only when it needs the owner: a password, a key file, a legal declaration, a payment, a real phone.
-- Settle publishing once, at the start: "when it passes, may I send it?" Do not ask again at the end.
+- Settle publishing once, on the same page as the approval below: "when it passes, may I send it?" Do not ask again at the end.
 - **Price and payment model are the owner's decision, always.** Subscription or one-time purchase, paid download, trial, discounts, amounts, countries: ask, bring one recommendation with its reason, and put nothing in a store or in code before they say yes. A draft price counts too.
+- **Show it, then ask. Nothing below goes into a store or a release before the owner has seen it and said yes:** app name and subtitle, icon, screenshots, preview video, header, search asset, feature graphic, promo film, pictures inside the app, and every price. Being asked to "publish it" does not replace this.
+- Show them together on one page, once: the real files at phone size, every language side by side, the price table per plan, and next to each choice your recommendation. One page, one answer. If something changes after the yes, show only that part again.
+- Write the answer and its date in the launch log. No line in the log means there is no approval.
 - These also need the owner's own yes: store submissions and releases, ad spending, messages to people, new accounts, permanent deletions. A yes for one app is not a yes for the next one.
 - Never type, print or commit passwords, API keys, `.p8` files or `.env` secrets. Open the page, fill in the rest, and give the owner the file path.
 - Say what was not tested. "Works in the simulator" is not "works on a phone".
@@ -175,6 +178,7 @@ Rules for these files:
 - `docs/launch/CHECKLIST.md` is the launch log. Read it first, and add a dated line after each submission and each result.
 - **No new app is sent without a screen recording from a real phone**: first start, permissions, main flow, paywall without confirming a purchase. App Review asks for it (Guideline 2.1), and a missing one costs days. Attach it and say so in the review note. Never pass off a simulator recording as a phone.
 - `docs/launch/review-notes.txt` goes into App Review Information. Follow its steps yourself in the build you send.
+- First check the launch log for the owner's yes on the name, icon, pictures, videos and prices (part 1). No yes, no submission.
 - Order: build uploaded and valid, texts, all store files from part 8, privacy answers, age rating, content rights, then products, then submit.
 - The first subscriptions and purchases must be in the same submission as the version, each with a review screenshot.
 - "Unfulfilled compliance requirement" means an open question on the App Compliance page, for example the two about mainland China. Answer truthfully and write down what you answered.

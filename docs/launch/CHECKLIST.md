@@ -12,6 +12,7 @@ Work top to bottom. Each line is something that has blocked or delayed a real su
 ## Store listing
 
 - [ ] Name (30), subtitle (30), keywords (100, comma separated, no spaces, no words already in the name), description, promo text. Draft them in `docs/launch/listing/`.
+- [ ] Owner saw one page with the name, icon, screenshots, videos, header, search asset, in-app pictures and prices, and said yes. Date: ____
 - [ ] Support URL, marketing URL and privacy policy URL all load and are not the same page.
 - [ ] Screenshots for the largest iPhone size (6.9"). Every other size can reuse them.
 - [ ] App preview video, 886 × 1920, 15 to 30 s, 30 fps, with an audio track, in every store language. Only the app's own screens, no price.
