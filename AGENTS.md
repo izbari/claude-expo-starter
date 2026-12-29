@@ -27,6 +27,9 @@ Write one page and decide: separate app, small feature in an app that exists, or
 - Rivals on the App Store, Google Play and the web, free ones included, with links and today's prices. Do not call a feature missing if you have not tried the app.
 - Where the first customers come from: the exact words they type, per country and language. The number of search results is not search volume.
 - **Languages, decided here and written down.** List the countries where this problem exists and the languages people search in there, then name the launch languages. An app for one country's rule needs that country's languages only; an app for everyone starts with more. English alone is a decision, never something that was forgotten.
+  - An app for everyone launches in at least these 14: English, German, French, Spanish, Italian, Brazilian Portuguese, Dutch, Polish, Turkish, Japanese, Korean, Simplified Chinese, Traditional Chinese and Hindi. Then add the language of every country where the owner's other apps already sell.
+  - Write the Spanish so it works in Spain and in Latin America, and the English so it works in the United States first. Check the fonts for Chinese, Japanese, Korean and Hindi in the app, the pictures and the videos.
+  - Fewer than 14 is the owner's choice, with the reason written next to it.
 - What counts as success, in numbers and with a date, and what makes you stop.
 - Mark every number as measured, from a source, or a guess.
 
@@ -167,7 +170,7 @@ The store page is part of the product. **A new app is not ready until all of the
 Languages:
 
 - A launch language is complete only when all of it exists: the app's texts, permission questions, notifications, emails and exported files, the paywall, product names in the store, the listing, keywords researched in that language (not translated), screenshots, preview video, header and search asset.
-- Record the footage again with the app running in that language, with names, dates, units and currency from that country. A translated caption over an English screen is not localized.
+- Record the footage again with the app running in that language, with names, dates, units and currency from that country. A translated caption over an English screen is not localized. The same goes for part names, labels and the closing card inside a video.
 - Before sending, print one table: language by item. An empty cell means not ready.
 
 What the screenshots say:
